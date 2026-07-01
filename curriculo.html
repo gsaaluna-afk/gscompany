@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Currículo Profissional</title>
+    <style>
+      :root {
+        --bg: #f4f7fb;
+        --card: #ffffff;
+        --text: #1f2937;
+        --muted: #6b7280;
+        --accent: #2563eb;
+        --border: #e5e7eb;
+      }
+
+      * { box-sizing: border-box; }
+      body {
+        margin: 0;
+        font-family: Arial, Helvetica, sans-serif;
+        background: var(--bg);
+        color: var(--text);
+        line-height: 1.6;
+      }
+
+      .container {
+        max-width: 900px;
+        margin: 30px auto;
+        background: var(--card);
+        box-shadow: 0 10px 30px rgba(0,0,0,0.08);
+        border-radius: 16px;
+        overflow: hidden;
+      }
+
+      .header {
+        background: linear-gradient(135deg, #1d4ed8, #2563eb);
+        color: white;
+        padding: 35px 40px;
+      }
+
+      .header h1 {
+        margin: 0 0 8px;
+        font-size: 2rem;
+      }
+
+      .header p {
+        margin: 4px 0;
+        opacity: 0.95;
+      }
+
+      .content {
+        padding: 35px 40px 45px;
+      }
+
+      .section {
+        margin-bottom: 24px;
+      }
+
+      .section h2 {
+        color: var(--accent);
+        border-bottom: 2px solid var(--border);
+        padding-bottom: 6px;
+        margin-bottom: 12px;
+        font-size: 1.15rem;
+      }
+
+      .row {
+        display: flex;
+        justify-content: space-between;
+        gap: 12px;
+        margin-bottom: 8px;
+      }
+
+      .bold { font-weight: bold; }
+      .muted { color: var(--muted); }
+      ul { margin: 6px 0 0 18px; }
+
+      @media (max-width: 700px) {
+        .header, .content {
+          padding: 24px 20px;
+        }
+        .row {
+          flex-direction: column;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <div class="container">
+      <div class="header">
+        <h1>Nome Sobrenome</h1>
+        <p>Profissional de Administração / Atendimento / Recursos Humanos</p>
+        <p>E-mail: seuemail@email.com | Telefone: (11) 99999-9999</p>
+        <p>Cidade, Estado</p>
+      </div>
+
+      <div class="content">
+        <div class="section">
+          <h2>Resumo Profissional</h2>
+          <p>Profissional com experiência em atendimento ao cliente, organização de processos, suporte administrativo e comunicação eficiente. Capacidade de trabalhar em equipe, resolver problemas com rapidez e manter foco em resultados.</p>
+        </div>
+
+        <div class="section">
+          <h2>Experiência Profissional</h2>
+
+          <div class="row">
+            <span class="bold">Analista Administrativo</span>
+            <span class="muted">2022 - Atual</span>
+          </div>
+          <div class="muted">Empresa Exemplo LTDA</div>
+          <ul>
+            <li>Organização de documentos e rotina administrativa.</li>
+            <li>Atendimento a clientes e suporte operacional.</li>
+            <li>Elaboração de relatórios e controle de processos.</li>
+          </ul>
+
+          <div class="row" style="margin-top: 12px;">
+            <span class="bold">Atendente</span>
+            <span class="muted">2019 - 2022</span>
+          </div>
+          <div class="muted">Empresa de Serviços</div>
+          <ul>
+            <li>Recepção e atendimento ao público.</li>
+            <li>Registro de informações e organização de agenda.</li>
+            <li>Suporte na solução de demandas diárias.</li>
+          </ul>
+        </div>
+
+        <div class="section">
+          <h2>Formação</h2>
+          <div class="row">
+            <span class="bold">Curso Superior em Administração</span>
+            <span class="muted">2020 - 2023</span>
+          </div>
+          <div class="muted">Universidade Exemplo</div>
+        </div>
+
+        <div class="section">
+          <h2>Habilidades</h2>
+          <ul>
+            <li>Atendimento ao cliente</li>
+            <li>Organização e planejamento</li>
+            <li>Pacote Office</li>
+            <li>Comunicação efetiva</li>
+            <li>Trabalho em equipe</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>
